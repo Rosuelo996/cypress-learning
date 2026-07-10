@@ -23,10 +23,35 @@ This project contains practical exercises completed while learning Cypress, cove
 
 ## Tech Stack
 
+- Next.js 15
+- React 19
 - Cypress
-- React
-- Next.js
 - JavaScript
+
+## Getting Started
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+In a new terminal, open Cypress:
+
+```bash
+npx cypress open
+```
+
+Choose either:
+
+- **E2E Testing** to run end-to-end tests
+- **Component Testing** to run component tests
 
 ## Purpose
 
